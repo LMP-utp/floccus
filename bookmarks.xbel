@@ -6526,9 +6526,6 @@
         <title>Set up a WSL development environment | Microsoft Learn</title>
       </bookmark>
     </folder>
-    <bookmark href="https://aistudio.google.com/apps" id="2143">
-      <title>Google AI Studio</title>
-    </bookmark>
     <bookmark href="https://www.youtube.com/watch?v=1G-I5OqgCdM" id="2144">
       <title>El Acertijo que HUMILLA a la Inteligencia Artificial - YouTube</title>
     </bookmark>
@@ -6847,6 +6844,9 @@
   </folder>
   <bookmark href="https://notebook.google.com/" id="5196">
     <title>Gemini Notebook</title>
+  </bookmark>
+  <bookmark href="https://aistudio.google.com/apps" id="2143">
+    <title>Google AI Studio</title>
   </bookmark>
   <bookmark href="https://gamma.app/create" id="5198">
     <title>Crear con IA | Gamma</title>
