@@ -6580,9 +6580,6 @@
     <bookmark href="https://www.youtube.com/watch?v=FktvHK4fZ0E" id="2159">
       <title>Domina el 90% de Antigravity en 25 Minutos - YouTube</title>
     </bookmark>
-    <bookmark href="https://aistudio.google.com/apps" id="2143">
-      <title>Google AI Studio</title>
-    </bookmark>
   </folder>
   <folder id="1972">
     <title>App Servers</title>
@@ -6847,6 +6844,9 @@
   </folder>
   <bookmark href="https://notebook.google.com/" id="5196">
     <title>Gemini Notebook</title>
+  </bookmark>
+  <bookmark href="https://aistudio.google.com/apps" id="2143">
+    <title>Google AI Studio</title>
   </bookmark>
   <bookmark href="https://gamma.app/create" id="5198">
     <title>Crear con IA | Gamma</title>
