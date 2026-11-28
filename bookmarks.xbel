@@ -6229,9 +6229,6 @@
     <bookmark href="https://www.sistemasuni.edu.pe/WebAlumno/Alumno/Login" id="5347">
       <title>Edutiva ERP - Sistema Integrado de Gestion Academica y Administrativa</title>
     </bookmark>
-    <bookmark href="https://www.ctic.uni.edu.pe/cursos-gratuitos-oti-uni/" id="5340">
-      <title>Cursos gratuitos OTI UNI – CTIC – UNI</title>
-    </bookmark>
     <bookmark href="https://pit-virtual.uni.edu.pe/" id="5348">
       <title>Página Principal | PITVIRTUAL</title>
     </bookmark>
@@ -6583,6 +6580,9 @@
     <bookmark href="https://www.youtube.com/watch?v=FktvHK4fZ0E" id="2159">
       <title>Domina el 90% de Antigravity en 25 Minutos - YouTube</title>
     </bookmark>
+    <bookmark href="https://aistudio.google.com/apps" id="2143">
+      <title>Google AI Studio</title>
+    </bookmark>
   </folder>
   <folder id="1972">
     <title>App Servers</title>
@@ -6833,6 +6833,9 @@
       <title>Bootstrap 5 | How to create a Responsive Navbar | Step by Step Tutorial - YouTube</title>
     </bookmark>
   </folder>
+  <bookmark href="https://www.ctic.uni.edu.pe/cursos-gratuitos-oti-uni/" id="5340">
+    <title>Cursos gratuitos OTI UNI – CTIC – UNI</title>
+  </bookmark>
 </folder>
 <folder id="5197">
   <title>IA</title>
@@ -6844,9 +6847,6 @@
   </folder>
   <bookmark href="https://notebook.google.com/" id="5196">
     <title>Gemini Notebook</title>
-  </bookmark>
-  <bookmark href="https://aistudio.google.com/apps" id="2143">
-    <title>Google AI Studio</title>
   </bookmark>
   <bookmark href="https://gamma.app/create" id="5198">
     <title>Crear con IA | Gamma</title>
