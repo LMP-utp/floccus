@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :5347: for Floccus bookmark sync browser extension -->
+<!--- highestId :5348: for Floccus bookmark sync browser extension -->
 
 <folder id="2">
   <title>ST y FT y VD</title>
@@ -6229,6 +6229,12 @@
     <bookmark href="https://www.sistemasuni.edu.pe/WebAlumno/Alumno/Login" id="5347">
       <title>Edutiva ERP - Sistema Integrado de Gestion Academica y Administrativa</title>
     </bookmark>
+    <bookmark href="https://www.ctic.uni.edu.pe/cursos-gratuitos-oti-uni/" id="5340">
+      <title>Cursos gratuitos OTI UNI – CTIC – UNI</title>
+    </bookmark>
+    <bookmark href="https://pit-virtual.uni.edu.pe/" id="5348">
+      <title>Página Principal | PITVIRTUAL</title>
+    </bookmark>
   </folder>
   <folder id="1967">
     <title>Moodle</title>
@@ -6830,9 +6836,6 @@
       <title>Bootstrap 5 | How to create a Responsive Navbar | Step by Step Tutorial - YouTube</title>
     </bookmark>
   </folder>
-  <bookmark href="https://www.ctic.uni.edu.pe/cursos-gratuitos-oti-uni/" id="5340">
-    <title>Cursos gratuitos OTI UNI – CTIC – UNI</title>
-  </bookmark>
 </folder>
 <folder id="5197">
   <title>IA</title>
