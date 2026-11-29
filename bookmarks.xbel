@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :5365: for Floccus bookmark sync browser extension -->
+<!--- highestId :5366: for Floccus bookmark sync browser extension -->
 
 <folder id="2">
   <title>ST y FT y VD</title>
@@ -10369,6 +10369,9 @@
   </bookmark>
   <bookmark href="https://www.acm.org/education/curricula-recommendations" id="5134">
     <title>Curricula Recommendations</title>
+  </bookmark>
+  <bookmark href="https://www.online-stopwatch.com/" id="5366">
+    <title>Online Stopwatch</title>
   </bookmark>
 </folder>
 <folder id="3271">
