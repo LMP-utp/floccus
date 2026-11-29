@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :5367: for Floccus bookmark sync browser extension -->
+<!--- highestId :5368: for Floccus bookmark sync browser extension -->
 
 <folder id="2">
   <title>ST y FT y VD</title>
@@ -6222,9 +6222,6 @@
     <title>How to host your bookmarks on Github? error 401 · floccusaddon/floccus · Discussion #1655</title>
   </bookmark>
 </folder>
-<folder id="5367">
-  <title>Django</title>
-</folder>
 <folder id="1841">
   <title>Progr</title>
   <folder id="5346">
@@ -6234,6 +6231,12 @@
     </bookmark>
     <bookmark href="https://pit-virtual.uni.edu.pe/" id="5348">
       <title>Página Principal | PITVIRTUAL</title>
+    </bookmark>
+  </folder>
+  <folder id="5367">
+    <title>Django</title>
+    <bookmark href="https://docs.djangoproject.com/en/6.1/intro/install/" id="5368">
+      <title>Quick install guide | Django documentation | Django</title>
     </bookmark>
   </folder>
   <folder id="1967">
