@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :5369: for Floccus bookmark sync browser extension -->
+<!--- highestId :5370: for Floccus bookmark sync browser extension -->
 
 <folder id="2">
   <title>ST y FT y VD</title>
@@ -6234,6 +6234,9 @@
     </bookmark>
     <bookmark href="https://pit-virtual.uni.edu.pe/" id="5348">
       <title>Página Principal | PITVIRTUAL</title>
+    </bookmark>
+    <bookmark href="https://www.w3schools.com/" id="5370">
+      <title>W3Schools Online Web Tutorials</title>
     </bookmark>
   </folder>
   <folder id="5367">
