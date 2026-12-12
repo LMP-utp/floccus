@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :5371: for Floccus bookmark sync browser extension -->
+<!--- highestId :5373: for Floccus bookmark sync browser extension -->
 
 <folder id="2">
   <title>ST y FT y VD</title>
@@ -13438,6 +13438,9 @@
     <bookmark href="https://manualmachine.com/lenovo/dualboot/16552964-setup-guide/" id="5371">
       <title>Lenovo Dual Boot Setup Guide - ManualMachine.com</title>
     </bookmark>
+    <bookmark href="https://www.youtube.com/watch?v=qplmpFDE2X0" id="5372">
+      <title>Zorin OS 18.2 llegó HOY: deshacerse de Windows es aún más fácil - YouTube</title>
+    </bookmark>
   </folder>
   <folder id="4096">
     <title>Backup</title>
@@ -13500,6 +13503,9 @@
     </bookmark>
     <bookmark href="https://eltallerdelbit.com/servidor-samba/" id="4334">
       <title>Instalar y configurar un Servidor Samba en Linux - El Taller del Bit</title>
+    </bookmark>
+    <bookmark href="https://www.youtube.com/watch?v=QZWIMMUgN24" id="5373">
+      <title>🟢SOLUCIÓN: Tras actualizar Forticlient, sin Internet en la VPN #smythsys #forticlient #vpn - YouTube</title>
     </bookmark>
   </folder>
   <bookmark href="http://www.sromero.org/wiki/linux/sistema/pringao_howto" id="4106">
