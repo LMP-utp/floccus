@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :5375: for Floccus bookmark sync browser extension -->
+<!--- highestId :5376: for Floccus bookmark sync browser extension -->
 
 <folder id="2">
   <title>ST y FT y VD</title>
@@ -11337,6 +11337,9 @@
     </bookmark>
     <bookmark href="https://www.youtube.com/watch?v=11FAtFGuuVI" id="5375">
       <title>🔨 Cómo tapar la humedad de una pared con placas de yeso | Paso a paso - YouTube</title>
+    </bookmark>
+    <bookmark href="https://www.youtube.com/watch?v=4yaNgyxF86I" id="5376">
+      <title>COMO MASILLAR una pared de DRYWALL para que tu mismo lo hagas | HOW TO PUTTY a DRYWALL wall - YouTube</title>
     </bookmark>
   </folder>
   <folder id="3574">
